@@ -366,6 +366,8 @@ encrypted-tbn2.gstatic.com
 encrypted-tbn3.gstatic.com
 gstatic.com
 t0.gstatic.com
+t1.gstatic.com
+t2.gstatic.com
 redirector.gvt1.com
 people-pa.googleapis.com
 peoplestack-pa.clients6.google.com
